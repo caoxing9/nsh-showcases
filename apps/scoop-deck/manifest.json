@@ -1,0 +1,18 @@
+{
+  "id": "scoop-deck",
+  "name": "ScoopDeck",
+  "author": "JQiue",
+  "description": "A native Windows desktop app for Scoop: browse installed and available packages, inspect manifests, and install, update, or uninstall apps with live progress.",
+  "category": "dev",
+  "platforms": [
+    "Windows"
+  ],
+  "website": null,
+  "source": "https://github.com/JQiue/scoop-deck",
+  "publishedAt": "2026-12-21T19:05:00+08:00",
+  "previews": [
+    "preview0.png",
+    "preview1.png",
+    "preview2.png"
+  ]
+}
