@@ -4,9 +4,16 @@
   "author": "Bagus",
   "description": "A native spreadsheet for Windows 11 with Excel's shortcuts and habits. Opens in about 0.2 seconds, scrolls a million rows, supports 497 functions and charts, and warns before saving an .xlsx file would lose anything.",
   "category": "work",
-  "platforms": ["Windows"],
+  "platforms": [
+    "Windows"
+  ],
   "website": "https://selegrid.ultrafast.work/",
   "source": "https://github.com/ultrafastwork/selegrid",
   "publishedAt": "2026-12-24T18:00:00+08:00",
-  "previews": ["preview0.png", "preview1.png"]
+  "previews": [
+    "preview0.png",
+    "preview1.png"
+  ],
+  "stars": 0,
+  "starsUpdatedAt": "2026-12-24T10:30:31.707Z"
 }
