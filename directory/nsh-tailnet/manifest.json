@@ -1,0 +1,11 @@
+{
+  "id": "nsh-tailnet",
+  "name": "nsh-tailnet",
+  "author": "hisea",
+  "description": "A Tailscale node inside a Native Shell app: it joins your tailnet and reaches your own machines, without the Tailscale app installed.",
+  "category": "library",
+  "platforms": ["iOS"],
+  "source": "https://github.com/hisea/nsh-tailnet",
+  "website": null,
+  "publishedAt": "2026-12-24T00:00:00Z"
+}
