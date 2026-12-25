@@ -1,0 +1,18 @@
+{
+  "id": "operad",
+  "name": "operad",
+  "author": "hisea",
+  "description": "Bots and coding agents that follow your workflow, on your own computer. Give a task to Claude Code, Codex, pi or another agent: it is coded, checked, reviewed and merged step by step, and waits for you when a decision is yours.",
+  "category": "dev",
+  "platforms": [
+    "macOS"
+  ],
+  "website": "https://operad.io/",
+  "source": "https://github.com/hisea/operad",
+  "publishedAt": "2026-12-24T21:35:23Z",
+  "previews": [
+    "preview0.png",
+    "preview1.png",
+    "preview2.png"
+  ]
+}
