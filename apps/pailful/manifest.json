@@ -4,9 +4,17 @@
   "author": "anh-ld",
   "description": "A native macOS client for S3 storage. Browse buckets like folders in Finder, preview files, follow uploads and downloads, move files between buckets, and share links. Works with AWS S3, Cloudflare R2, Hetzner and any S3-compatible service.",
   "category": "dev",
-  "platforms": ["macOS"],
+  "platforms": [
+    "macOS"
+  ],
   "website": null,
   "source": "https://github.com/anh-ld/pailful",
   "publishedAt": "2026-12-24T12:35:15Z",
-  "previews": ["preview0.png", "preview1.png", "preview2.png"]
+  "previews": [
+    "preview0.png",
+    "preview1.png",
+    "preview2.png"
+  ],
+  "stars": 0,
+  "starsUpdatedAt": "2026-12-25T01:21:57.952Z"
 }
