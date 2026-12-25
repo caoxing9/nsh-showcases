@@ -1,0 +1,11 @@
+{
+  "id": "nsh-appicon",
+  "name": "nsh-appicon",
+  "author": "hisea",
+  "description": "Change an app's icon while it runs: the Dock icon on macOS, an alternate Home Screen icon on iOS.",
+  "category": "library",
+  "platforms": ["iOS", "macOS"],
+  "source": "https://github.com/hisea/nsh-appicon",
+  "website": null,
+  "publishedAt": "2026-12-24T00:00:00Z"
+}
